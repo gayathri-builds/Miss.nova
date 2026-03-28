@@ -1,6 +1,6 @@
 import fs from 'fs';
 const models = JSON.parse(fs.readFileSync('models.json'));
-const key = 'AIzaSyDDf72fB5ynmWRAbtdiVFnD4xQoF4akkw0';
+const key = '-------------------------------';
 
 const testModel = async (model) => {
     try {
